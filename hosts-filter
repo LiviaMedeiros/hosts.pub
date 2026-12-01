@@ -2127,6 +2127,7 @@
 0.0.0.0 wf.frontend.weborama.fr
 0.0.0.0 wcm.solution.weborama.fr
 0.0.0.0 bestgore.fun
+0.0.0.0 jitsu.ixbt.games
 0.0.0.0 i.clean.gg
 0.0.0.0 bid.glass
 0.0.0.0 mediation.goog
@@ -2428,6 +2429,7 @@
 0.0.0.0 qsearch-a.akamaihd.net
 0.0.0.0 statics-marketingsites-eus-ms-com.akamaized.net
 0.0.0.0 cdn.alfasense.net
+0.0.0.0 3p.ampproject.net
 0.0.0.0 www.anrdoezrs.net
 0.0.0.0 r.apkpure.net
 0.0.0.0 report.apkpure.net
@@ -2614,6 +2616,7 @@
 0.0.0.0 prod.content-signature-chains.prod.webservices.mozgcp.net
 0.0.0.0 bcd.prod.mdn.prod.webservices.mozgcp.net
 0.0.0.0 prod-games-particle.merino.prod.webservices.mozgcp.net
+0.0.0.0 prod-images.merino.prod.webservices.mozgcp.net
 0.0.0.0 prod.ohttp-gateway.prod.webservices.mozgcp.net
 0.0.0.0 prod.remote-settings.prod.webservices.mozgcp.net
 0.0.0.0 assets-prod.sumo.prod.webservices.mozgcp.net
