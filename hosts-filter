@@ -1821,6 +1821,7 @@
 0.0.0.0 c.umsns.com
 0.0.0.0 cdn.unblockia.com
 0.0.0.0 hb.undertone.com
+0.0.0.0 engine-data.services.api.unity.com
 0.0.0.0 collect.analytics.unity3d.com
 0.0.0.0 cdp.cloud.unity3d.com
 0.0.0.0 perf-events.cloud.unity3d.com
