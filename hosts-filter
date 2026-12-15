@@ -1241,6 +1241,7 @@
 0.0.0.0 target.microsoft.com
 0.0.0.0 watson.telemetry.microsoft.com
 0.0.0.0 telemetry.visualstudio.microsoft.com
+0.0.0.0 api.webxtsvc.microsoft.com
 0.0.0.0 www.microvirt.com
 0.0.0.0 tracking.minitool.com
 0.0.0.0 pixel.mintigo.com
@@ -3037,6 +3038,7 @@
 0.0.0.0 betsonsport.ru
 0.0.0.0 www.betsonsport.ru
 0.0.0.0 cdn.bitrix24.ru
+0.0.0.0 cdn-ru.bitrix24.ru
 0.0.0.0 bs-dante.ru
 0.0.0.0 adviser.bs-dante.ru
 0.0.0.0 static.bs-dante.ru
