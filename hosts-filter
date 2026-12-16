@@ -2523,6 +2523,7 @@
 0.0.0.0 dpm.demdex.net
 0.0.0.0 mscom.demdex.net
 0.0.0.0 autocomplete.diginetica.net
+0.0.0.0 catalog.diginetica.net
 0.0.0.0 cdn.diginetica.net
 0.0.0.0 tracking.diginetica.net
 0.0.0.0 tracking-app.diginetica.net
@@ -2777,6 +2778,8 @@
 0.0.0.0 pushprofit.net
 0.0.0.0 b.px-cdn.net
 0.0.0.0 www.qksrv.net
+0.0.0.0 ads.rapt-c-0.net
+0.0.0.0 ads.rapt-c-1.net
 0.0.0.0 a.researchgate.net
 0.0.0.0 cdn.retailrocket.net
 0.0.0.0 gallery.retailrocket.net
@@ -3027,6 +3030,7 @@
 0.0.0.0 cm.p.altergeo.ru
 0.0.0.0 sdk-api.apptracer.ru
 0.0.0.0 easy.au.ru
+0.0.0.0 ac.avito.ru
 0.0.0.0 ads-storage.avito.ru
 0.0.0.0 cs.avito.ru
 0.0.0.0 mon.avito.ru
@@ -3167,6 +3171,7 @@
 0.0.0.0 widgets.mango-office.ru
 0.0.0.0 quiz.marquiz.ru
 0.0.0.0 script.marquiz.ru
+0.0.0.0 static.me-talk.ru
 0.0.0.0 content.rbc.medialand.ru
 0.0.0.0 mediametrics.ru
 0.0.0.0 news.mediametrics.ru
