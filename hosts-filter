@@ -732,6 +732,7 @@
 0.0.0.0 feedback-pa.clients6.google.com
 0.0.0.0 firealerts-pa.clients6.google.com
 0.0.0.0 firebase.clients6.google.com
+0.0.0.0 geminiweb-pa.clients6.google.com
 0.0.0.0 grimoireoss-pa.clients6.google.com
 0.0.0.0 iam.clients6.google.com
 0.0.0.0 instantmessaging-pa.clients6.google.com
@@ -2515,6 +2516,7 @@
 0.0.0.0 idt-gjrlg5-mreu10lb.loc-ru-ru.chk-webapp.res-ok.dur-0.v1.dc-telemetry.net
 0.0.0.0 idt-jtialt-msvhg6hr.loc-ru-ru.chk-webapp.res-ok.dur-0.v1.dc-telemetry.net
 0.0.0.0 idt-l0z00n-mw2lj70n.loc-ru-ru.chk-webapp.res-ok.dur-0.v1.dc-telemetry.net
+0.0.0.0 idt-my2urv-mxsix3y1.loc-ru-ru.chk-webapp.res-ok.dur-0.v1.dc-telemetry.net
 0.0.0.0 idt-ncrgd7-mrm2p5y0.loc-ru-ru.chk-webapp.res-ok.dur-0.v1.dc-telemetry.net
 0.0.0.0 idt-uzm0a7-mrm3t91h.loc-ru-ru.chk-webapp.res-ok.dur-0.v1.dc-telemetry.net
 0.0.0.0 idt-xkenmp-msjt0epk.loc-ru-ru.chk-webapp.res-ok.dur-0.v1.dc-telemetry.net
@@ -3038,6 +3040,7 @@
 0.0.0.0 sntr.avito.ru
 0.0.0.0 stats.avito.ru
 0.0.0.0 tracking.banki.ru
+0.0.0.0 bbj3nb.ru
 0.0.0.0 autocontext.begun.ru
 0.0.0.0 betsonsport.ru
 0.0.0.0 www.betsonsport.ru
