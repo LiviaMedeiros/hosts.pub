@@ -7,6 +7,7 @@
 0.0.0.0 events.character.ai
 0.0.0.0 sensor.crushon.ai
 0.0.0.0 sentry.crushon.ai
+0.0.0.0 bobid-ip.hybrid.ai
 0.0.0.0 content.hybrid.ai
 0.0.0.0 dm.hybrid.ai
 0.0.0.0 dm-eu.hybrid.ai
@@ -2240,6 +2241,7 @@
 0.0.0.0 ssdk-sg.pangle.io
 0.0.0.0 cdn.piano.io
 0.0.0.0 experience-ap.piano.io
+0.0.0.0 plausible.io
 0.0.0.0 polyfill.io
 0.0.0.0 sdk.postscript.io
 0.0.0.0 mweb-hb.presage.io
