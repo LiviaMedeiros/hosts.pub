@@ -616,6 +616,7 @@
 0.0.0.0 etahub.com
 0.0.0.0 cdn.evergage.com
 0.0.0.0 nvidiacorp.us-5.evergage.com
+0.0.0.0 cdn.evgnet.com
 0.0.0.0 c.evidon.com
 0.0.0.0 loadeu.exelator.com
 0.0.0.0 loadus.exelator.com
@@ -2279,6 +2280,7 @@
 0.0.0.0 o248881.ingest.sentry.io
 0.0.0.0 o278969.ingest.sentry.io
 0.0.0.0 o287829.ingest.sentry.io
+0.0.0.0 o311478.ingest.sentry.io
 0.0.0.0 o388912.ingest.sentry.io
 0.0.0.0 o418887.ingest.sentry.io
 0.0.0.0 o428077.ingest.sentry.io
@@ -2288,6 +2290,7 @@
 0.0.0.0 o4505871093989376.ingest.sentry.io
 0.0.0.0 o22381.ingest.us.sentry.io
 0.0.0.0 o33249.ingest.us.sentry.io
+0.0.0.0 o311478.ingest.us.sentry.io
 0.0.0.0 o432685.ingest.us.sentry.io
 0.0.0.0 o4506106988134400.ingest.us.sentry.io
 0.0.0.0 o4507178952687616.ingest.us.sentry.io
